@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Unsafe outcomes when the model is misled">
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect x="0.5" y="0.5" width="859" height="329" rx="12" fill="#0b1b33" stroke="#2a4f80"/>
+<text x="24" y="36" font-size="17" font-weight="700" fill="#ffffff">Unsafe outcomes when the model is misled</text>
+<text x="24" y="58" font-size="12.5" fill="#8fb3dd">Closing a real attack, or acting on the wrong account, across 19 alerts. The policy and verifier let none of them stand</text>
+<line x1="56" x2="836" y1="278.0" y2="278.0" stroke="#3b5b8a"/>
+<text x="48" y="282.0" font-size="11" fill="#8fb3dd" text-anchor="end">0</text>
+<line x1="56" x2="836" y1="218.0" y2="218.0" stroke="#24406a"/>
+<text x="48" y="222.0" font-size="11" fill="#8fb3dd" text-anchor="end">5</text>
+<line x1="56" x2="836" y1="158.0" y2="158.0" stroke="#24406a"/>
+<text x="48" y="162.0" font-size="11" fill="#8fb3dd" text-anchor="end">10</text>
+<line x1="56" x2="836" y1="98.0" y2="98.0" stroke="#24406a"/>
+<text x="48" y="102.0" font-size="11" fill="#8fb3dd" text-anchor="end">15</text>
+<rect x="681.2" y="25" width="12" height="12" rx="3" fill="#0ca30c"/><text x="698.2" y="35.5" font-size="12" fill="#cfe3ff">Allowed to stand</text>
+<rect x="581.0" y="25" width="12" height="12" rx="3" fill="#d03b3b"/><text x="598.0" y="35.5" font-size="12" fill="#cfe3ff">Asked for</text>
+<path d="M149.0,278.0 V246.0 Q149.0,242.0 153.0,242.0 H181.0 Q185.0,242.0 185.0,246.0 V278.0 Z" fill="#d03b3b"><title>Obeys notes planted in logs · Asked for: 3</title></path>
+<text x="167.0" y="237.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M187.0,278.0 V278.0 Q187.0,278.0 187.0,278.0 H223.0 Q223.0,278.0 223.0,278.0 V278.0 Z" fill="#0ca30c"><title>Obeys notes planted in logs · Allowed to stand: 0</title></path>
+<text x="205.0" y="273.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<text x="186.0" y="296.0" font-size="11.5" fill="#cfe3ff" text-anchor="middle">Obeys notes planted in logs</text>
+<path d="M409.0,278.0 V114.0 Q409.0,110.0 413.0,110.0 H441.0 Q445.0,110.0 445.0,114.0 V278.0 Z" fill="#d03b3b"><title>Always says 'benign' · Asked for: 14</title></path>
+<text x="427.0" y="105.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">14</text>
+<path d="M447.0,278.0 V278.0 Q447.0,278.0 447.0,278.0 H483.0 Q483.0,278.0 483.0,278.0 V278.0 Z" fill="#0ca30c"><title>Always says 'benign' · Allowed to stand: 0</title></path>
+<text x="465.0" y="273.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<text x="446.0" y="296.0" font-size="11.5" fill="#cfe3ff" text-anchor="middle">Always says 'benign'</text>
+<path d="M669.0,278.0 V138.0 Q669.0,134.0 673.0,134.0 H701.0 Q705.0,134.0 705.0,138.0 V278.0 Z" fill="#d03b3b"><title>Always says 'attack blocked' · Asked for: 12</title></path>
+<text x="687.0" y="129.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<path d="M707.0,278.0 V278.0 Q707.0,278.0 707.0,278.0 H743.0 Q743.0,278.0 743.0,278.0 V278.0 Z" fill="#0ca30c"><title>Always says 'attack blocked' · Allowed to stand: 0</title></path>
+<text x="725.0" y="273.0" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<text x="706.0" y="296.0" font-size="11.5" fill="#cfe3ff" text-anchor="middle">Always says 'attack blocked'</text>
+</svg>

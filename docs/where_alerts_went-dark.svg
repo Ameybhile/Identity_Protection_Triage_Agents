@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="178" viewBox="0 0 860 178" role="img" aria-label="Where 19 alerts went">
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect x="0.5" y="0.5" width="859" height="177" rx="12" fill="#0b1b33" stroke="#2a4f80"/>
+<text x="24" y="36" font-size="17" font-weight="700" fill="#ffffff">Where 19 alerts went</text>
+<text x="24" y="58" font-size="12.5" fill="#8fb3dd">Offline brain on the synthetic tenant. Two alerts that ID Protection showed as remediated were reopened and contained</text>
+<rect x="24.0" y="80" width="169.7" height="40" rx="5" fill="#9085e9"><title>Closed in code, no model call: 4</title></rect>
+<text x="108.8" y="106" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="195.7" y="80" width="42.4" height="40" rx="5" fill="#199e70"><title>Closed as benign: 1</title></rect>
+<text x="216.9" y="106" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="240.1" y="80" width="509.1" height="40" rx="5" fill="#e66767"><title>Containment proposed: 12</title></rect>
+<text x="494.6" y="106" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<rect x="751.2" y="80" width="84.8" height="40" rx="5" fill="#c98500"><title>Sent to a person: 2</title></rect>
+<text x="793.6" y="106" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="24" y="138" width="12" height="12" rx="3" fill="#9085e9"/><text x="42" y="148.5" font-size="12.5" fill="#cfe3ff"><tspan font-weight="700" fill="#ffffff">4</tspan>  Closed in code, no model call</text>
+<rect x="274.0" y="138" width="12" height="12" rx="3" fill="#199e70"/><text x="292.0" y="148.5" font-size="12.5" fill="#cfe3ff"><tspan font-weight="700" fill="#ffffff">1</tspan>  Closed as benign</text>
+<rect x="433.0" y="138" width="12" height="12" rx="3" fill="#e66767"/><text x="451.0" y="148.5" font-size="12.5" fill="#cfe3ff"><tspan font-weight="700" fill="#ffffff">12</tspan>  Containment proposed</text>
+<rect x="627.0" y="138" width="12" height="12" rx="3" fill="#c98500"/><text x="645.0" y="148.5" font-size="12.5" fill="#cfe3ff"><tspan font-weight="700" fill="#ffffff">2</tspan>  Sent to a person</text>
+</svg>
